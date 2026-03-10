@@ -1,0 +1,156 @@
+.first{
+    position: absolute;
+    width: 550px;
+    height : 285px;
+    background: #6943FF;
+
+}
+
+.title{
+    position: absolute;
+    font-family: Inter;
+    font-weight: 800px;
+    font-style: Extra Bold;
+    font-size: 28px;
+    line-height: 38px;
+    letter-spacing: -3%;
+    text-align: center;
+    color: #FFFFFF;
+    left: 51px;
+    top: 33px;
+}
+
+input{
+    position: absolute;
+    width: 117px;
+    height: 83px;
+    top: 101px;
+    left: 217px;
+    opacity: 1;
+    border-radius: 5px;
+    border-width: 2px;
+    background: #6943FF;
+    border: 2px solid #B295FF;
+    font-family: Inter;
+    font-weight: 800;
+    font-style: Extra Bold;
+    font-size: 58px;
+    line-height: 24.39px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #FFFFFF;
+
+}
+
+button{
+    position: absolute;
+    width: 117px;
+    height: 42px;
+    top: 209px;
+    left: 217px;
+    opacity: 1;
+    border-radius: 5px;
+    background-color: #FFFFFF;
+    box-shadow: 0px 1px 2px 0px #0000000D;
+    font-family: Inter;
+    font-weight: 500px;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #000000;
+    border: 2px solid white;
+}
+
+.second{
+    position: absolute;
+    width: 550px;
+    height: 450px;
+    top: 286px;
+    opacity: 1;
+    background: #1F2937;
+
+}
+
+.length{
+    position:absolute;
+    width: 500px;
+    height: 108.57313537597656px;
+    top: 32px;
+    left: 25px;
+    opacity: 1;
+    border-top-left-radius: 4.68px;
+    background: #273549;
+}
+
+.ltext{
+    width: 346;
+    height: 25;
+    top: 31px;
+    left: 77px;
+    opacity: 1;
+    font-family: Inter;
+    font-weight: 600;
+    font-style: Semi Bold;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:  #CCC1FF;
+}
+
+#lvalue{
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:  #FFFFFF;
+}
+
+
+.volume{
+    position:absolute;
+    width: 500px;
+    height: 108.57313537597656px;
+    top: 172px;
+    left: 25px;
+    opacity: 1;
+    border-top-left-radius: 4.68px;
+    background: #273549;
+}
+
+
+.mass{
+    position:absolute;
+    width: 500px;
+    height: 108.57313537597656px;
+    top: 314px;
+    left: 25px;
+    opacity: 1;
+    border-top-left-radius: 4.68px;
+    background: #273549;
+}
+
+
+
+#vvalue{
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:  #FFFFFF;
+}
+
+#mvalue{
+    font-family: Inter;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+    color:  #FFFFFF;
+}
