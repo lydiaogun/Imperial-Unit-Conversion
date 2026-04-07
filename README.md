@@ -17,28 +17,29 @@ A simple frontend unit converter that converts between metric and imperial value
 
 ## Project Structure
 
-```text
-.
-├── file.html
-├── hello.js
-├── style.css
-└── README.md
+    .
+    ├── file.html
+    ├── hello.js
+    ├── style.css
+    └── README.md
 
 ## How To Run
-Open the project folder.
-Open file.html in your browser.
-Enter a number in the input field.
-Click the Convert button to see the conversion results.
+
+1. Open the project folder.
+2. Open `file.html` in your browser.
+3. Enter a number in the input field.
+4. Click the `Convert` button to see the conversion results.
 
 ## How It Works
+
 The app listens for a click on the convert button, reads the value entered by the user, and updates three result sections:
 
-Length: meters <-> feet
-Volume: liters <-> gallons
-Mass: kilograms <-> pounds
-
+- Length: meters <-> feet
+- Volume: liters <-> gallons
+- Mass: kilograms <-> pounds
 
 ## Notes
-The interface is currently designed as a static browser app with no build step or external dependencies.
-The main HTML entry file is named file.html.
-Styling is handled in style.css, and conversion logic is handled in hello.js.
+
+- The interface is currently designed as a static browser app with no build step or external dependencies.
+- The main HTML entry file is named `file.html`.
+- Styling is handled in `style.css`, and conversion logic is handled in `hello.js`.
